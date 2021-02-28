@@ -1,4 +1,3 @@
-# Setup and Usage
 Once installed, you can control the required and blacklisted mods for your server via the following commands.
 
 `/wg [blacklist|required] add [<modId>] [<versionPredicate>]`
