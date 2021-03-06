@@ -1,5 +1,13 @@
 Once installed, you can control the required and blacklisted mods for your server via the following commands.
 
+<br>
+
+`/wg require_mods_that_add_blocks_and_items [true|false]`
+
+Whether or not to automatically require mods that add blocks and items.
+
+<br>
+
 `/wg [blacklist|required|whitelist] add [<modId>] [<versionPredicate>]`
 
 Adds a mod to either the blacklist or the required mods list.
